@@ -66,7 +66,7 @@ MyClass.field; // zwraca ture
 MyClass.getRandomDigit(); // zwraca 1
 ```
 ### Inne
-**transient** - Modyfikator ten służy do oznaczania pól obiektu, które będą ignorowane w czasie serializacji.
-**volatile** - Zmiana wartości tak oznaczonego pola jest od razu widoczna dla wszystkich wątków.
-**native** - Zaawansowany modyfikator, którym oznaczane są metody wykonywane przez JNI (Java Native Interface). W praktyce oznacza to, że metody te są implementowane w języku innym niż Java, a JVM wywołując je odwołuje się do mechanizmów pozwalających na komunikację z np C++.
-**strictfp** - Metoda lub klasa oznaczona w ten sposób będzie wykonywana tak by wszystkie obliczenia były zgodne ze standardem IEEE-754.
+* **transient** - Modyfikator ten służy do oznaczania pól obiektu, które będą ignorowane w czasie serializacji.
+* **volatile** - Zmiana wartości tak oznaczonego pola jest od razu widoczna dla wszystkich wątków.
+* **native** - Zaawansowany modyfikator, którym oznaczane są metody wykonywane przez JNI (Java Native Interface). W praktyce oznacza to, że metody te są implementowane w języku innym niż Java, a JVM wywołując je odwołuje się do mechanizmów pozwalających na komunikację z np C++.
+* **strictfp** - Metoda lub klasa oznaczona w ten sposób będzie wykonywana tak by wszystkie obliczenia były zgodne ze standardem IEEE-754.
