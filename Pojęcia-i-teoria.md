@@ -7,3 +7,4 @@ Maszyna wirtualna dostarcza dużo narzędzi odciążających programistów. Zarz
 ## Pojęcia
 * **Java Development Kit (JDK)** - środowisko programistyczne
 * **Java Runtime Environment (JRE)** - środowisko uruchomieniowe
+* **Kod źródłowy** - miejsce, w którym za pomocą instrukcji definujemy, co komputer ma wykonać.
