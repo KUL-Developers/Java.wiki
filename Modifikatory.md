@@ -52,3 +52,16 @@ Klasy oznaczone jako final nie można rozszerzyć
 ```java
 public final class MyClass {}
 ```
+### Modyfikator **static**
+Pole ma ta sama wartość dla instancji danej klasy. Rozpatrujemy zmienne i metody nie w kontekscie obiektu, a całej definicji klasy.
+```java
+class MyClass {
+    static boolean field = true;
+    static int getRandomDigit() {
+        return 1;
+    }
+}
+
+MyClass.field; // zwraca ture
+MyClass.getRandomDigit(); // zwraca 1
+```
