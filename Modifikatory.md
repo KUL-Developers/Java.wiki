@@ -48,3 +48,7 @@ class ClassB extends KlasaA{
     //void method(){}    
 }
 ```
+Klasy oznaczone jako final nie można rozszerzyć
+```java
+public final class MyClass {}
+```
